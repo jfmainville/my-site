@@ -180,11 +180,11 @@ export const projects: Project[] = [
     href: `${GITHUB_URL}/my-site`,
   },
   {
-    name: "revunk",
+    name: "revhunk",
     description:
       "A terminal UI for reviewing AI agents' diffs and managing pull requests without leaving the keyboard.",
     language: "Go",
-    href: `${GITHUB_URL}/revunk`,
+    href: `${GITHUB_URL}/revhunk`,
   },
   {
     name: "iac-playbook",
