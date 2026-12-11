@@ -13,6 +13,14 @@ describe("<Projects/>", () => {
     });
   });
 
+  it("links revhunk to its current repository", () => {
+    render(<Projects />);
+    expect(screen.getByRole("link", { name: /revhunk/i })).toHaveAttribute(
+      "href",
+      "https://github.com/jfmainville/revhunk",
+    );
+  });
+
   it("shows each project's language and only the fluovibe palette", () => {
     render(<Projects />);
     projects.forEach((project) => {
